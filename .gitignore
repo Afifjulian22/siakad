@@ -1,0 +1,36 @@
+# File konfigurasi sensitif
+config.php
+*.env
+.env.local
+
+# Database files
+*.sql
+*.db
+*.mdb
+
+# Log files
+*.log
+error_log
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# XAMPP/WAMP
+htdocs/
+mysql/data/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cache/temporary
+cache/
+tmp/
+temp/
+
+# Upload folder (jika ada)
+uploads/
